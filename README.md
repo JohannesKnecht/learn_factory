@@ -18,7 +18,7 @@ Use the [Knowledge Graph](https://github.com/JohannesKnecht/knowledge_graph) to 
 
 **Prerequisite mastery and working memory.** Teaching a prerequisite once is not enough. Before introducing a dependent concept, establish its foundations in long-term memory so that the learner can recall and use them accurately and with little conscious effort. The design goal is to preserve as much working memory as possible for the new idea rather than spending it on reconstructing the basics.
 
-Use spaced repetition with active retrieval to strengthen recall over time, and spaced independent practice to develop fluency in prerequisite procedures. Look for reliable performance after a delay, without hints or substantial reconstruction. An immediate correct response after instruction is not sufficient evidence of durable mastery. If prerequisite knowledge is still effortful or unreliable, strengthen it before introducing the dependent concept. Continue with unrelated ready objectives when appropriate. See the [Prerequisite Check](https://github.com/JohannesKnecht/prerequisite_check) for the readiness check.
+Design recall and independent practice activities that allow the foundations to be reinforced over time. The authoring task is to identify the prerequisites; the application decides when an individual learner has retained them sufficiently to proceed. See [OSBLP learning progression](https://github.com/JohannesKnecht/OpenScienceBasedLearningPlatform/blob/main/docs/learning-progression.md) for the proposed readiness policy.
 
 ### 3. Teach before testing
 
@@ -26,10 +26,10 @@ Use a consistent progression:
 
 1. **Information:** Introduce the idea, define unfamiliar terms, explain the notation and show the principle in a simple setting.
 2. **Worked examples:** Demonstrate how to apply the idea. Show each meaningful step, why it is valid and how to arrive at the answer. Start with the simplest useful case.
-3. **Independent practice:** Ask the learner to apply the same principle without seeing the solution. Increase complexity only within the established prerequisites.
+3. **Independent practice:** Ask the learner to apply the same principle without seeing the solution or consulting the instructional material. Increase complexity only within the established prerequisites.
 4. **Feedback:** After an attempt, show whether the result is correct and explain the decisive reasoning. If needed, revisit the explanation and offer another attempt with a different example.
 
-The first independent task must be solvable from the explanation, the worked examples and established prerequisites. An optional diagnostic question can check *existing* knowledge, but must not assume a new idea has already been taught.
+The first independent task must be solvable from the explanation, the worked examples and established prerequisites. Once independent assessment begins, the learner must not be able to reopen explanations, worked examples, previous solutions or other aid material until the attempt is finished. Supply only the information and tools inherent to the task. An optional diagnostic question can check *existing* knowledge, but must not assume a new idea has already been taught.
 
 ### 4. Design practice that actually tests the objective
 
@@ -49,11 +49,13 @@ Create recall cards for knowledge worth remembering, not a second copy of the le
 
 Use performance on independent practice and later retrieval to decide whether the learner needs further practice. Completing a page, viewing an explanation or making a single lucky choice is not proof of mastery.
 
-For mastery-based progression, define what successful independent performance looks like for each objective. When a learner struggles, identify the missing concept or skill, provide targeted guidance and then reassess with a fresh task. Unlock dependent objectives when the required knowledge is sufficiently established. Do not prescribe one universal number of correct answers or one fixed review interval for every skill.
+For mastery-based progression, define what successful independent performance looks like for each objective. When a learner struggles, identify the missing concept or skill, provide targeted guidance and then reassess with a fresh task. The application handles individual progression according to its [learning progression policy](https://github.com/JohannesKnecht/OpenScienceBasedLearningPlatform/blob/main/docs/learning-progression.md). Do not prescribe one universal number of correct answers or one fixed review interval for every skill.
 
-Schedule reviews of previously learned material at intervals adapted to recall performance, and provide appropriate additional practice when it is not. Mix established related skills where doing so requires the learner to choose the right approach. Do not interleave unfamiliar procedures before introducing them.
+**Apply spaced repetition to both facts and lessons.** Definitions, symbols, formulas and other individual facts are reviewed through flashcards. Skills learned in lessons must also be assessed repeatedly at spaced intervals through fresh, equivalent independent tasks. Use an adaptive scheduler such as FSRS for both types of review, with the schedule responding to the learner's own performance. Do not assume that reviewing a card also reviews or preserves the corresponding applied skill.
 
-Keep recall performance and practical skill performance distinct: remembering a rule does not establish that the learner can apply it.
+A scheduled lesson review is an unaided assessment, not a rereading of the lesson. Present a fresh task that tests the same objective without showing the explanation, worked examples, solutions or aid material. Keep those resources inaccessible during the attempt, including through back navigation. Record the learner's independent result before showing feedback or reopening instructional material. If the learner needs help, treat that as a need for further practice rather than evidence of independent mastery; provide guidance after the attempt and reassess with another task.
+
+Use separate evidence for factual recall and independent application. Both use the same principle of adaptive spacing, but their intervals may differ because remembering a rule and applying it are distinct abilities. Mix established related skills where doing so requires the learner to choose the right approach. Do not interleave unfamiliar procedures before introducing them.
 
 ## Building a course
 
@@ -69,12 +71,13 @@ Keep recall performance and practical skill performance distinct: remembering a 
 ## A quick quality check
 
 - Is the objective clear and assessable?
-- Is all essential prior knowledge sufficiently durable and fluent to leave working memory available for the new idea?
+- Are all essential prerequisites represented, with suitable activities to develop durable and fluent knowledge?
 - Does the explanation precede examples, and examples precede independent tasks?
 - Can the learner solve the first task without guessing or looking up an untaught idea?
 - Are the examples and practice aligned with the objective, with accurate and useful feedback?
 - Are all answers correct in the final task wording and presentation?
 - Do the recall cards test only individual retained facts?
+- Are lesson-level skills reviewed over spaced intervals independently of flashcards, without access to explanations or worked examples during assessment?
 - Can the learner progress independently and revisit weak knowledge?
 - Does the course graph remain consistent after this change?
 

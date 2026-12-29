@@ -16,6 +16,10 @@ Decide what the learner needs to know before reading the explanation or attempti
 
 Use the [Knowledge Graph](https://github.com/JohannesKnecht/knowledge_graph) to connect those dependencies and the [Prerequisite Check](https://github.com/JohannesKnecht/prerequisite_check) to verify them. A lesson must not depend on concepts that appear only later. Do not hide a second lesson inside a worked example or a feedback message.
 
+**Prerequisite mastery and working memory.** Teaching a prerequisite once is not enough. Before introducing a dependent concept, establish its foundations in long-term memory so that the learner can recall and use them accurately and with little conscious effort. The design goal is to preserve as much working memory as possible for the new idea rather than spending it on reconstructing the basics.
+
+Use spaced repetition with active retrieval to strengthen recall over time, and spaced independent practice to develop fluency in prerequisite procedures. Look for reliable performance after a delay, without hints or substantial reconstruction. An immediate correct response after instruction is not sufficient evidence of durable mastery. If prerequisite knowledge is still effortful or unreliable, strengthen it before introducing the dependent concept. Continue with unrelated ready objectives when appropriate. See the [Prerequisite Check](https://github.com/JohannesKnecht/prerequisite_check) for the readiness check.
+
 ### 3. Teach before testing
 
 Use a consistent progression:
@@ -65,7 +69,7 @@ Keep recall performance and practical skill performance distinct: remembering a 
 ## A quick quality check
 
 - Is the objective clear and assessable?
-- Is all essential prior knowledge established?
+- Is all essential prior knowledge sufficiently durable and fluent to leave working memory available for the new idea?
 - Does the explanation precede examples, and examples precede independent tasks?
 - Can the learner solve the first task without guessing or looking up an untaught idea?
 - Are the examples and practice aligned with the objective, with accurate and useful feedback?
